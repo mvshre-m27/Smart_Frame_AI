@@ -1,0 +1,3 @@
+method,CRL_crop,CRL_map,jitter_acc,path_len,flicker
+EMA cut-gated,0.0,7.5,0.001,0.315,0.002
+EMA no gate,13.4,21.25,0.001,0.624,0.002

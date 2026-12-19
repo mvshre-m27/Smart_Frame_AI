@@ -1,0 +1,124 @@
+{
+  "ms_00": {
+    "cuts": [
+      60
+    ],
+    "n_frames": 120,
+    "sources": [
+      "scene_04.mp4",
+      "scene_01.mp4"
+    ],
+    "fps": 30
+  },
+  "ms_01": {
+    "cuts": [
+      60,
+      120
+    ],
+    "n_frames": 180,
+    "sources": [
+      "scene_01.mp4",
+      "scene_00.mp4",
+      "scene_06.mp4"
+    ],
+    "fps": 30
+  },
+  "ms_02": {
+    "cuts": [
+      60,
+      120
+    ],
+    "n_frames": 180,
+    "sources": [
+      "scene_00.mp4",
+      "scene_02.mp4",
+      "scene_08.mp4"
+    ],
+    "fps": 30
+  },
+  "ms_03": {
+    "cuts": [
+      60
+    ],
+    "n_frames": 120,
+    "sources": [
+      "scene_02.mp4",
+      "scene_00.mp4"
+    ],
+    "fps": 30
+  },
+  "ms_04": {
+    "cuts": [
+      60
+    ],
+    "n_frames": 120,
+    "sources": [
+      "scene_09.mp4",
+      "scene_06.mp4"
+    ],
+    "fps": 30
+  },
+  "ms_05": {
+    "cuts": [
+      60,
+      120
+    ],
+    "n_frames": 180,
+    "sources": [
+      "scene_07.mp4",
+      "scene_01.mp4",
+      "scene_00.mp4"
+    ],
+    "fps": 30
+  },
+  "ms_06": {
+    "cuts": [
+      60
+    ],
+    "n_frames": 120,
+    "sources": [
+      "scene_00.mp4",
+      "scene_04.mp4"
+    ],
+    "fps": 30
+  },
+  "ms_07": {
+    "cuts": [
+      60,
+      120
+    ],
+    "n_frames": 180,
+    "sources": [
+      "scene_04.mp4",
+      "scene_07.mp4",
+      "scene_00.mp4"
+    ],
+    "fps": 30
+  },
+  "ms_08": {
+    "cuts": [
+      60,
+      120
+    ],
+    "n_frames": 180,
+    "sources": [
+      "scene_03.mp4",
+      "scene_08.mp4",
+      "scene_05.mp4"
+    ],
+    "fps": 30
+  },
+  "ms_09": {
+    "cuts": [
+      60,
+      120
+    ],
+    "n_frames": 180,
+    "sources": [
+      "scene_08.mp4",
+      "scene_07.mp4",
+      "scene_06.mp4"
+    ],
+    "fps": 30
+  }
+}
